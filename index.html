@@ -324,7 +324,7 @@
                 <button class="top-tab" onclick="switchModule('historical', this)">🕰️ Historical Engine</button>
             </div>
             <div class="topbar-right">
-                <span class="last-updated" id="lastUpdated"><span class="dot dot-fresh"></span> Updated: 23 Nov 2026, 02:34 PM</span>
+                <span class="last-updated" id="lastUpdated"><span class="dot dot-fresh"></span> Updated: 23 Nov 2026, 03:10 PM</span>
                 <button class="refresh-btn" id="refreshBtn" onclick="refreshData()" title="Re-fetch market data">
                     <span class="refresh-icon">🔄</span>
                     <span class="spinner"></span>
@@ -360,10 +360,10 @@
                         <span>🚀</span> Breakouts <span class="nav-count">3</span>
                     </div>
                     <div class="nav-item" onclick="switchView('daily-watchlist', this)">
-                        <span>🎯</span> Watchlist <span class="nav-count">4</span>
+                        <span>🎯</span> Watchlist <span class="nav-count">8</span>
                     </div>
                     <div class="nav-item" onclick="switchView('daily-universe', this)">
-                        <span>🌌</span> Full Universe <span class="nav-count">8</span>
+                        <span>🌌</span> Full Universe <span class="nav-count">15</span>
                     </div>
                 </div>
 
@@ -425,7 +425,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:RATNAVEER" target="_blank" class="tv-link" title="Open in TradingView">RATNAVEER</a>
                         </td>
                         <td><span class="badge">Basic Materials</span></td>
-                        <td>1</td>
+                        <td>2</td>
                         <td style="font-weight: 600;">60.56</td>
                         <td class="price-cell">403.3</td>
                         <td><span class='positive'>+8.07%</span></td>
@@ -444,7 +444,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:SAMBHV" target="_blank" class="tv-link" title="Open in TradingView">SAMBHV</a>
                         </td>
                         <td><span class="badge">Basic Materials</span></td>
-                        <td>1</td>
+                        <td>2</td>
                         <td style="font-weight: 600;">42.27</td>
                         <td class="price-cell">176.9</td>
                         <td><span class='positive'>+7.27%</span></td>
@@ -463,7 +463,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:SYNCOMF" target="_blank" class="tv-link" title="Open in TradingView">SYNCOMF</a>
                         </td>
                         <td><span class="badge">Healthcare</span></td>
-                        <td>3</td>
+                        <td>4</td>
                         <td style="font-weight: 600;">47.01</td>
                         <td class="price-cell">22.89</td>
                         <td><span class='positive'>+6.4%</span></td>
@@ -521,6 +521,25 @@
                 </thead>
                 <tbody>
     
+                    <tr class="" data-symbol="ABDL">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('ABDL', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ABDL" target="_blank" class="tv-link" title="Open in TradingView">ABDL</a>
+                        </td>
+                        <td><span class="badge">Consumer Defensive</span></td>
+                        <td>1</td>
+                        <td style="font-weight: 600;">31.06</td>
+                        <td class="price-cell">802.85</td>
+                        <td><span class='positive'>+3.38%</span></td>
+                        <td>22456.53</td>
+                        <td><span class='positive'>+45.5%</span></td>
+                        <td><span class='positive'>+17.3%</span></td>
+                        <td>0.84</td>
+                        <td><span class='positive'>+21.0%</span></td>
+                    </tr>
+        
                     <tr class="" data-symbol="PVRINOX">
                         <td class="star-cell">
                             <button class="star-btn" onclick="toggleFocus('PVRINOX', this)" title="Add to Focus">☆</button>
@@ -529,7 +548,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:PVRINOX" target="_blank" class="tv-link" title="Open in TradingView">PVRINOX</a>
                         </td>
                         <td><span class="badge">Communication Services</span></td>
-                        <td>2</td>
+                        <td>3</td>
                         <td style="font-weight: 600;">41.87</td>
                         <td class="price-cell">1699.7</td>
                         <td><span class='positive'>+2.99%</span></td>
@@ -548,7 +567,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:ENTERO" target="_blank" class="tv-link" title="Open in TradingView">ENTERO</a>
                         </td>
                         <td><span class="badge">Healthcare</span></td>
-                        <td>3</td>
+                        <td>4</td>
                         <td style="font-weight: 600;">33.77</td>
                         <td class="price-cell">1883.7</td>
                         <td><span class='negative'>-1.39%</span></td>
@@ -567,7 +586,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:ATHERENERG" target="_blank" class="tv-link" title="Open in TradingView">ATHERENERG</a>
                         </td>
                         <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>4</td>
+                        <td>5</td>
                         <td style="font-weight: 600;">35.03</td>
                         <td class="price-cell">1979.2</td>
                         <td><span class='positive'>+3.95%</span></td>
@@ -578,23 +597,80 @@
                         <td><span class='positive'>+46.7%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="ABDL">
+                    <tr class="" data-symbol="THELEELA">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('ABDL', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('THELEELA', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ABDL" target="_blank" class="tv-link" title="Open in TradingView">ABDL</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:THELEELA" target="_blank" class="tv-link" title="Open in TradingView">THELEELA</a>
                         </td>
-                        <td><span class="badge">Consumer Defensive</span></td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
                         <td>5</td>
-                        <td style="font-weight: 600;">31.06</td>
-                        <td class="price-cell">802.85</td>
-                        <td><span class='positive'>+3.38%</span></td>
-                        <td>22456.53</td>
-                        <td><span class='positive'>+45.5%</span></td>
-                        <td><span class='positive'>+17.3%</span></td>
-                        <td>0.84</td>
-                        <td><span class='positive'>+21.0%</span></td>
+                        <td style="font-weight: 600;">32.21</td>
+                        <td class="price-cell">686.35</td>
+                        <td><span class='positive'>+1.05%</span></td>
+                        <td>22921.2</td>
+                        <td><span class='positive'>+95.2%</span></td>
+                        <td><span class='positive'>+17.0%</span></td>
+                        <td>0.28</td>
+                        <td><span class='positive'>+23.0%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="MOTILALOFS">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('MOTILALOFS', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS" target="_blank" class="tv-link" title="Open in TradingView">MOTILALOFS</a>
+                        </td>
+                        <td><span class="badge">Financial Services</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">31.66</td>
+                        <td class="price-cell">1235.0</td>
+                        <td><span class='positive'>+3.72%</span></td>
+                        <td>74467.69</td>
+                        <td><span class='negative'>-14.9%</span></td>
+                        <td><span class='negative'>-5.0%</span></td>
+                        <td>1.72</td>
+                        <td><span class='positive'>+36.9%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="SOUTHBANK">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('SOUTHBANK', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SOUTHBANK" target="_blank" class="tv-link" title="Open in TradingView">SOUTHBANK</a>
+                        </td>
+                        <td><span class="badge">Financial Services</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">30.56</td>
+                        <td class="price-cell">58.87</td>
+                        <td><span class='negative'>-0.77%</span></td>
+                        <td>15425.45</td>
+                        <td><span class='positive'>+12.5%</span></td>
+                        <td><span class='positive'>+12.8%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td><span class='positive'>+94.9%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="KMEW">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('KMEW', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:KMEW" target="_blank" class="tv-link" title="Open in TradingView">KMEW</a>
+                        </td>
+                        <td><span class="badge">Industrials</span></td>
+                        <td>7</td>
+                        <td style="font-weight: 600;">31.07</td>
+                        <td class="price-cell">709.4</td>
+                        <td><span class='positive'>+0.55%</span></td>
+                        <td>8996.72</td>
+                        <td><span class='negative'>-94.0%</span></td>
+                        <td><span class='negative'>-38.7%</span></td>
+                        <td>0.33</td>
+                        <td><span class='positive'>+38.9%</span></td>
                     </tr>
         
                 </tbody>
@@ -644,6 +720,44 @@
                 </thead>
                 <tbody>
     
+                    <tr class="" data-symbol="HMAAGRO">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('HMAAGRO', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:HMAAGRO" target="_blank" class="tv-link" title="Open in TradingView">HMAAGRO</a>
+                        </td>
+                        <td><span class="badge">Consumer Defensive</span></td>
+                        <td>1</td>
+                        <td style="font-weight: 600;">81.79</td>
+                        <td class="price-cell">40.03</td>
+                        <td><span class='positive'>+31.27%</span></td>
+                        <td>2004.58</td>
+                        <td><span class='positive'>+105.9%</span></td>
+                        <td><span class='positive'>+31.7%</span></td>
+                        <td>0.97</td>
+                        <td><span class='positive'>+24.1%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="ABDL">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('ABDL', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ABDL" target="_blank" class="tv-link" title="Open in TradingView">ABDL</a>
+                        </td>
+                        <td><span class="badge">Consumer Defensive</span></td>
+                        <td>1</td>
+                        <td style="font-weight: 600;">31.06</td>
+                        <td class="price-cell">802.85</td>
+                        <td><span class='positive'>+3.38%</span></td>
+                        <td>22456.53</td>
+                        <td><span class='positive'>+45.5%</span></td>
+                        <td><span class='positive'>+17.3%</span></td>
+                        <td>0.84</td>
+                        <td><span class='positive'>+21.0%</span></td>
+                    </tr>
+        
                     <tr class="" data-symbol="RATNAVEER">
                         <td class="star-cell">
                             <button class="star-btn" onclick="toggleFocus('RATNAVEER', this)" title="Add to Focus">☆</button>
@@ -652,7 +766,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:RATNAVEER" target="_blank" class="tv-link" title="Open in TradingView">RATNAVEER</a>
                         </td>
                         <td><span class="badge">Basic Materials</span></td>
-                        <td>1</td>
+                        <td>2</td>
                         <td style="font-weight: 600;">60.56</td>
                         <td class="price-cell">403.3</td>
                         <td><span class='positive'>+8.07%</span></td>
@@ -671,7 +785,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:SAMBHV" target="_blank" class="tv-link" title="Open in TradingView">SAMBHV</a>
                         </td>
                         <td><span class="badge">Basic Materials</span></td>
-                        <td>1</td>
+                        <td>2</td>
                         <td style="font-weight: 600;">42.27</td>
                         <td class="price-cell">176.9</td>
                         <td><span class='positive'>+7.27%</span></td>
@@ -690,7 +804,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:PVRINOX" target="_blank" class="tv-link" title="Open in TradingView">PVRINOX</a>
                         </td>
                         <td><span class="badge">Communication Services</span></td>
-                        <td>2</td>
+                        <td>3</td>
                         <td style="font-weight: 600;">41.87</td>
                         <td class="price-cell">1699.7</td>
                         <td><span class='positive'>+2.99%</span></td>
@@ -709,7 +823,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:SYNCOMF" target="_blank" class="tv-link" title="Open in TradingView">SYNCOMF</a>
                         </td>
                         <td><span class="badge">Healthcare</span></td>
-                        <td>3</td>
+                        <td>4</td>
                         <td style="font-weight: 600;">47.01</td>
                         <td class="price-cell">22.89</td>
                         <td><span class='positive'>+6.4%</span></td>
@@ -728,7 +842,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:ENTERO" target="_blank" class="tv-link" title="Open in TradingView">ENTERO</a>
                         </td>
                         <td><span class="badge">Healthcare</span></td>
-                        <td>3</td>
+                        <td>4</td>
                         <td style="font-weight: 600;">33.77</td>
                         <td class="price-cell">1883.7</td>
                         <td><span class='negative'>-1.39%</span></td>
@@ -739,6 +853,25 @@
                         <td><span class='positive'>+40.5%</span></td>
                     </tr>
         
+                    <tr class="" data-symbol="WELSPUNLIV">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('WELSPUNLIV', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV" target="_blank" class="tv-link" title="Open in TradingView">WELSPUNLIV</a>
+                        </td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>5</td>
+                        <td style="font-weight: 600;">52.29</td>
+                        <td class="price-cell">270.76</td>
+                        <td><span class='positive'>+5.31%</span></td>
+                        <td>25490.56</td>
+                        <td><span class='positive'>+7.1%</span></td>
+                        <td><span class='positive'>+1.5%</span></td>
+                        <td>0.47</td>
+                        <td><span class='positive'>+34.3%</span></td>
+                    </tr>
+        
                     <tr class="" data-symbol="ATHERENERG">
                         <td class="star-cell">
                             <button class="star-btn" onclick="toggleFocus('ATHERENERG', this)" title="Add to Focus">☆</button>
@@ -747,7 +880,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:ATHERENERG" target="_blank" class="tv-link" title="Open in TradingView">ATHERENERG</a>
                         </td>
                         <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>4</td>
+                        <td>5</td>
                         <td style="font-weight: 600;">35.03</td>
                         <td class="price-cell">1979.2</td>
                         <td><span class='positive'>+3.95%</span></td>
@@ -758,23 +891,99 @@
                         <td><span class='positive'>+46.7%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="ABDL">
+                    <tr class="" data-symbol="THELEELA">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('ABDL', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('THELEELA', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ABDL" target="_blank" class="tv-link" title="Open in TradingView">ABDL</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:THELEELA" target="_blank" class="tv-link" title="Open in TradingView">THELEELA</a>
                         </td>
-                        <td><span class="badge">Consumer Defensive</span></td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
                         <td>5</td>
-                        <td style="font-weight: 600;">31.06</td>
-                        <td class="price-cell">802.85</td>
-                        <td><span class='positive'>+3.38%</span></td>
-                        <td>22456.53</td>
-                        <td><span class='positive'>+45.5%</span></td>
-                        <td><span class='positive'>+17.3%</span></td>
-                        <td>0.84</td>
-                        <td><span class='positive'>+21.0%</span></td>
+                        <td style="font-weight: 600;">32.21</td>
+                        <td class="price-cell">686.35</td>
+                        <td><span class='positive'>+1.05%</span></td>
+                        <td>22921.2</td>
+                        <td><span class='positive'>+95.2%</span></td>
+                        <td><span class='positive'>+17.0%</span></td>
+                        <td>0.28</td>
+                        <td><span class='positive'>+23.0%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="MOTILALOFS">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('MOTILALOFS', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS" target="_blank" class="tv-link" title="Open in TradingView">MOTILALOFS</a>
+                        </td>
+                        <td><span class="badge">Financial Services</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">31.66</td>
+                        <td class="price-cell">1235.0</td>
+                        <td><span class='positive'>+3.72%</span></td>
+                        <td>74467.69</td>
+                        <td><span class='negative'>-14.9%</span></td>
+                        <td><span class='negative'>-5.0%</span></td>
+                        <td>1.72</td>
+                        <td><span class='positive'>+36.9%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="SOUTHBANK">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('SOUTHBANK', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SOUTHBANK" target="_blank" class="tv-link" title="Open in TradingView">SOUTHBANK</a>
+                        </td>
+                        <td><span class="badge">Financial Services</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">30.56</td>
+                        <td class="price-cell">58.87</td>
+                        <td><span class='negative'>-0.77%</span></td>
+                        <td>15425.45</td>
+                        <td><span class='positive'>+12.5%</span></td>
+                        <td><span class='positive'>+12.8%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td><span class='positive'>+94.9%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="GREAVESCOT">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('GREAVESCOT', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT" target="_blank" class="tv-link" title="Open in TradingView">GREAVESCOT</a>
+                        </td>
+                        <td><span class="badge">Industrials</span></td>
+                        <td>7</td>
+                        <td style="font-weight: 600;">35.52</td>
+                        <td class="price-cell">269.13</td>
+                        <td><span class='positive'>+9.48%</span></td>
+                        <td>6269.42</td>
+                        <td><span class='negative'>-81.8%</span></td>
+                        <td><span class='positive'>+20.7%</span></td>
+                        <td>0.37</td>
+                        <td><span class='positive'>+44.8%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="KMEW">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('KMEW', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:KMEW" target="_blank" class="tv-link" title="Open in TradingView">KMEW</a>
+                        </td>
+                        <td><span class="badge">Industrials</span></td>
+                        <td>7</td>
+                        <td style="font-weight: 600;">31.07</td>
+                        <td class="price-cell">709.4</td>
+                        <td><span class='positive'>+0.55%</span></td>
+                        <td>8996.72</td>
+                        <td><span class='negative'>-94.0%</span></td>
+                        <td><span class='negative'>-38.7%</span></td>
+                        <td>0.33</td>
+                        <td><span class='positive'>+38.9%</span></td>
                     </tr>
         
                     <tr class="" data-symbol="WINDMACHIN">
@@ -785,7 +994,7 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:WINDMACHIN" target="_blank" class="tv-link" title="Open in TradingView">WINDMACHIN</a>
                         </td>
                         <td><span class="badge">Industrials</span></td>
-                        <td>6</td>
+                        <td>7</td>
                         <td style="font-weight: 600;">11.23</td>
                         <td class="price-cell">354.7</td>
                         <td><span class='positive'>+13.84%</span></td>
