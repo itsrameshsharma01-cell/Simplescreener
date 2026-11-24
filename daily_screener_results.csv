@@ -1,16 +1,11 @@
 Symbol,Price,3M_Ret,1W_Ret,Dist_10EMA,Is_Watchlist,Is_Breakout,MarketCap_Cr,Sector,RS_Score,Debt_Equity,Free_Float,QoQ_Sales,QoQ_EPS,Sector_Rank
 HMAAGRO.NS,40.03,81.79,48.98,31.27,False,False,2004.58,Consumer Defensive,81.79,0.97,24.1,31.7,105.9,1
+PARAGMILK.NS,343.57,62.81,2.61,4.31,False,True,4295.09,Consumer Defensive,62.81,0.62,55.2,31.4,90.2,1
 ABDL.NS,802.85,31.06,1.41,3.38,True,False,22456.53,Consumer Defensive,31.06,0.84,21.0,17.3,45.5,1
-RATNAVEER.NS,403.3,60.56,12.26,8.07,False,True,3384.75,Basic Materials,60.56,0.24,47.6,23.1,-69.4,2
-SAMBHV.NS,176.9,42.27,7.87,7.27,False,True,5212.74,Basic Materials,42.27,0.48,30.6,14.2,7.8,2
-PVRINOX.NS,1699.7,41.87,1.33,2.99,True,False,16339.39,Communication Services,41.87,0.85,73.8,29.8,366.7,3
-SYNCOMF.NS,22.89,47.01,9.57,6.4,False,True,2151.66,Healthcare,47.01,0.03,49.8,-7.3,-3.7,4
-ENTERO.NS,1883.7,33.77,-4.22,-1.39,True,False,8206.57,Healthcare,33.77,0.48,40.5,7.6,19.3,4
-WELSPUNLIV.NS,270.76,52.29,1.94,5.31,False,False,25490.56,Consumer Cyclical,52.29,0.47,34.3,1.5,7.1,5
-ATHERENERG.NS,1979.2,35.03,3.7,3.95,True,False,78596.87,Consumer Cyclical,35.03,0.22,46.7,20.3,N/A,5
-THELEELA.NS,686.35,32.21,1.49,1.05,True,False,22921.2,Consumer Cyclical,32.21,0.28,23.0,17.0,95.2,5
-MOTILALOFS.NS,1235.0,31.66,-0.42,3.72,True,False,74467.69,Financial Services,31.66,1.72,36.9,-5.0,-14.9,6
-SOUTHBANK.NS,58.87,30.56,-3.01,-0.77,True,False,15425.45,Financial Services,30.56,N/A,94.9,12.8,12.5,6
-GREAVESCOT.NS,269.13,35.52,10.53,9.48,False,False,6269.42,Industrials,35.52,0.37,44.8,20.7,-81.8,7
-KMEW.NS,709.4,31.07,-3.89,0.55,True,False,8996.72,Industrials,31.07,0.33,38.9,-38.7,-94.0,7
-WINDMACHIN.NS,354.7,11.23,20.32,13.84,False,False,3669.71,Industrials,11.23,0.13,21.0,22.8,N/A,7
+ICIL.NS,593.3,35.55,7.82,6.8,False,False,11750.56,Consumer Cyclical,35.55,0.52,38.4,38.6,108.8,2
+ATHERENERG.NS,1979.2,35.03,3.7,3.95,True,False,78596.87,Consumer Cyclical,35.03,0.22,46.7,20.3,N/A,2
+THELEELA.NS,686.35,32.21,1.49,1.05,True,False,22921.2,Consumer Cyclical,32.21,0.28,23.0,17.0,95.2,2
+ENTERO.NS,1883.7,33.77,-4.22,-1.39,True,False,8206.57,Healthcare,33.77,0.48,40.5,7.6,19.3,3
+MOTILALOFS.NS,1235.0,31.66,-0.42,3.72,True,False,74467.69,Financial Services,31.66,1.72,36.9,-5.0,-14.9,4
+SOUTHBANK.NS,58.87,30.56,-3.01,-0.77,True,False,15425.45,Financial Services,30.56,N/A,94.9,12.8,12.5,4
+WINDMACHIN.NS,354.7,11.23,20.32,13.84,False,False,3669.71,Industrials,11.23,0.13,21.0,22.8,N/A,5
