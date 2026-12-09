@@ -324,7 +324,7 @@
                 <button class="top-tab" onclick="switchModule('historical', this)">🕰️ Historical Engine</button>
             </div>
             <div class="topbar-right">
-                <span class="last-updated" id="lastUpdated"><span class="dot dot-fresh"></span> Updated: 09 Dec 2026, 06:16 PM</span>
+                <span class="last-updated" id="lastUpdated"><span class="dot dot-fresh"></span> Updated: 09 Dec 2026, 07:13 PM</span>
                 <button class="refresh-btn" id="refreshBtn" onclick="refreshData()" title="Re-fetch market data">
                     <span class="refresh-icon">🔄</span>
                     <span class="spinner"></span>
@@ -357,13 +357,13 @@
                     </div>
     
                     <div class="nav-item active" onclick="switchView('daily-breakouts', this)">
-                        <span>🚀</span> Breakouts <span class="nav-count">0</span>
+                        <span>🚀</span> Breakouts <span class="nav-count">3</span>
                     </div>
                     <div class="nav-item" onclick="switchView('daily-watchlist', this)">
-                        <span>🎯</span> Watchlist <span class="nav-count">10</span>
+                        <span>🎯</span> Watchlist <span class="nav-count">6</span>
                     </div>
                     <div class="nav-item" onclick="switchView('daily-universe', this)">
-                        <span>🌌</span> Full Universe <span class="nav-count">18</span>
+                        <span>🌌</span> Full Universe <span class="nav-count">20</span>
                     </div>
                 </div>
 
@@ -417,6 +417,63 @@
                 </thead>
                 <tbody>
     
+                    <tr class="" data-symbol="ROSSTECH">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('ROSSTECH', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ROSSTECH" target="_blank" class="tv-link" title="Open in TradingView">ROSSTECH</a>
+                        </td>
+                        <td><span class="badge">Industrials</span></td>
+                        <td>3</td>
+                        <td style="font-weight: 600;">42.67</td>
+                        <td class="price-cell">1709.8</td>
+                        <td><span class='positive'>+9.29%</span></td>
+                        <td>6405.22</td>
+                        <td><span class='positive'>+35.4%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>2.91</td>
+                        <td><span class='positive'>+30.6%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="SANSERA">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('SANSERA', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SANSERA" target="_blank" class="tv-link" title="Open in TradingView">SANSERA</a>
+                        </td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">25.11</td>
+                        <td class="price-cell">5187.8</td>
+                        <td><span class='positive'>+4.13%</span></td>
+                        <td>33670.3</td>
+                        <td><span class='positive'>+24.8%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.24</td>
+                        <td><span class='positive'>+68.6%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="CENTUM">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('CENTUM', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:CENTUM" target="_blank" class="tv-link" title="Open in TradingView">CENTUM</a>
+                        </td>
+                        <td><span class="badge">Technology</span></td>
+                        <td>7</td>
+                        <td style="font-weight: 600;">29.56</td>
+                        <td class="price-cell">4698.3</td>
+                        <td><span class='positive'>+10.41%</span></td>
+                        <td>6530.86</td>
+                        <td><span class='negative'>-78.3%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.29</td>
+                        <td><span class='positive'>+48.2%</span></td>
+                    </tr>
+        
                 </tbody>
             </table>
             </div>
@@ -473,9 +530,9 @@
                         </td>
                         <td><span class="badge">Consumer Defensive</span></td>
                         <td>1</td>
-                        <td style="font-weight: 600;">85.02</td>
-                        <td class="price-cell">40.44</td>
-                        <td><span class='negative'>-0.92%</span></td>
+                        <td style="font-weight: 600;">87.6</td>
+                        <td class="price-cell">40.88</td>
+                        <td><span class='negative'>-0.05%</span></td>
                         <td>2025.11</td>
                         <td><span class='positive'>+105.6%</span></td>
                         <td><span class='neutral'>-</span></td>
@@ -491,34 +548,15 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:FILATEX" target="_blank" class="tv-link" title="Open in TradingView">FILATEX</a>
                         </td>
                         <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">52.54</td>
-                        <td class="price-cell">118.11</td>
-                        <td><span class='positive'>+3.38%</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">48.44</td>
+                        <td class="price-cell">115.22</td>
+                        <td><span class='positive'>+1.61%</span></td>
                         <td>5251.36</td>
                         <td><span class='positive'>+7.6%</span></td>
                         <td><span class='neutral'>-</span></td>
                         <td>0.26</td>
                         <td><span class='positive'>+26.0%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="PCJEWELLER">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('PCJEWELLER', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:PCJEWELLER" target="_blank" class="tv-link" title="Open in TradingView">PCJEWELLER</a>
-                        </td>
-                        <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">43.59</td>
-                        <td class="price-cell">15.49</td>
-                        <td><span class='positive'>+3.36%</span></td>
-                        <td>15192.22</td>
-                        <td><span class='positive'>+48.8%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.04</td>
-                        <td><span class='positive'>+47.5%</span></td>
                     </tr>
         
                     <tr class="" data-symbol="WHEELS">
@@ -529,10 +567,10 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:WHEELS" target="_blank" class="tv-link" title="Open in TradingView">WHEELS</a>
                         </td>
                         <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">40.08</td>
-                        <td class="price-cell">2295.6</td>
-                        <td><span class='positive'>+2.03%</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">42.47</td>
+                        <td class="price-cell">2317.0</td>
+                        <td><span class='positive'>+3.45%</span></td>
                         <td>6166.52</td>
                         <td><span class='positive'>+55.1%</span></td>
                         <td><span class='neutral'>-</span></td>
@@ -540,118 +578,61 @@
                         <td><span class='positive'>+38.4%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="PGIL">
+                    <tr class="" data-symbol="WELSPUNLIV">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('PGIL', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('WELSPUNLIV', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:PGIL" target="_blank" class="tv-link" title="Open in TradingView">PGIL</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV" target="_blank" class="tv-link" title="Open in TradingView">WELSPUNLIV</a>
                         </td>
                         <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">21.79</td>
-                        <td class="price-cell">1539.3</td>
-                        <td><span class='positive'>+2.01%</span></td>
-                        <td>14240.46</td>
-                        <td><span class='positive'>+25.1%</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">37.02</td>
+                        <td class="price-cell">287.35</td>
+                        <td><span class='positive'>+1.89%</span></td>
+                        <td>27480.78</td>
+                        <td><span class='positive'>+5.2%</span></td>
                         <td><span class='neutral'>-</span></td>
-                        <td>0.75</td>
-                        <td><span class='positive'>+35.8%</span></td>
+                        <td>0.47</td>
+                        <td><span class='positive'>+34.3%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="SAMBHV">
+                    <tr class="" data-symbol="NEOGEN">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('SAMBHV', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('NEOGEN', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SAMBHV" target="_blank" class="tv-link" title="Open in TradingView">SAMBHV</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:NEOGEN" target="_blank" class="tv-link" title="Open in TradingView">NEOGEN</a>
                         </td>
                         <td><span class="badge">Basic Materials</span></td>
-                        <td>4</td>
-                        <td style="font-weight: 600;">33.88</td>
-                        <td class="price-cell">179.74</td>
-                        <td><span class='positive'>+0.95%</span></td>
-                        <td>5296.42</td>
-                        <td><span class='positive'>+7.8%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.48</td>
-                        <td><span class='positive'>+30.6%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="RAYMOND">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('RAYMOND', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:RAYMOND" target="_blank" class="tv-link" title="Open in TradingView">RAYMOND</a>
-                        </td>
-                        <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">94.04</td>
-                        <td class="price-cell">1351.9</td>
-                        <td><span class='positive'>+2.59%</span></td>
-                        <td>9018.28</td>
-                        <td><span class='negative'>-27.6%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.32</td>
-                        <td><span class='positive'>+47.7%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="MANAKCOAT">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('MANAKCOAT', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:MANAKCOAT" target="_blank" class="tv-link" title="Open in TradingView">MANAKCOAT</a>
-                        </td>
-                        <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">33.93</td>
-                        <td class="price-cell">173.22</td>
-                        <td><span class='positive'>+3.56%</span></td>
-                        <td>2054.98</td>
-                        <td><span class='positive'>+32.9%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.53</td>
-                        <td><span class='positive'>+26.3%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="UNIMECH">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('UNIMECH', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:UNIMECH" target="_blank" class="tv-link" title="Open in TradingView">UNIMECH</a>
-                        </td>
-                        <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">26.09</td>
-                        <td class="price-cell">1955.1</td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">31.89</td>
+                        <td class="price-cell">3009.1</td>
                         <td><span class='positive'>+2.93%</span></td>
-                        <td>9951.85</td>
-                        <td><span class='positive'>+14.0%</span></td>
+                        <td>9146.72</td>
+                        <td><span class='negative'>-51.9%</span></td>
                         <td><span class='neutral'>-</span></td>
-                        <td>0.22</td>
-                        <td><span class='positive'>+20.3%</span></td>
+                        <td>1.04</td>
+                        <td><span class='positive'>+42.0%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="PDSL">
+                    <tr class="" data-symbol="ACUTAAS">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('PDSL', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('ACUTAAS', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:PDSL" target="_blank" class="tv-link" title="Open in TradingView">PDSL</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ACUTAAS" target="_blank" class="tv-link" title="Open in TradingView">ACUTAAS</a>
                         </td>
-                        <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">22.86</td>
-                        <td class="price-cell">462.45</td>
-                        <td><span class='positive'>+1.0%</span></td>
-                        <td>6531.03</td>
-                        <td><span class='positive'>+125.1%</span></td>
+                        <td><span class="badge">Basic Materials</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">27.5</td>
+                        <td class="price-cell">4295.2</td>
+                        <td><span class='positive'>+3.24%</span></td>
+                        <td>35613.94</td>
+                        <td><span class='positive'>+68.6%</span></td>
                         <td><span class='neutral'>-</span></td>
-                        <td>0.62</td>
-                        <td><span class='positive'>+23.0%</span></td>
+                        <td>0.01</td>
+                        <td><span class='positive'>+60.4%</span></td>
                     </tr>
         
                 </tbody>
@@ -710,14 +691,33 @@
                         </td>
                         <td><span class="badge">Consumer Defensive</span></td>
                         <td>1</td>
-                        <td style="font-weight: 600;">85.02</td>
-                        <td class="price-cell">40.44</td>
-                        <td><span class='negative'>-0.92%</span></td>
+                        <td style="font-weight: 600;">87.6</td>
+                        <td class="price-cell">40.88</td>
+                        <td><span class='negative'>-0.05%</span></td>
                         <td>2025.11</td>
                         <td><span class='positive'>+105.6%</span></td>
                         <td><span class='neutral'>-</span></td>
                         <td>0.97</td>
                         <td><span class='positive'>+24.1%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="CUPID">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('CUPID', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:CUPID" target="_blank" class="tv-link" title="Open in TradingView">CUPID</a>
+                        </td>
+                        <td><span class="badge">Consumer Defensive</span></td>
+                        <td>1</td>
+                        <td style="font-weight: 600;">53.43</td>
+                        <td class="price-cell">443.5</td>
+                        <td><span class='positive'>+5.2%</span></td>
+                        <td>63131.82</td>
+                        <td><span class='positive'>+21.7%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.2</td>
+                        <td><span class='positive'>+33.2%</span></td>
                     </tr>
         
                     <tr class="" data-symbol="STLNETWORK">
@@ -729,166 +729,14 @@
                         </td>
                         <td><span class="badge">Communication Services</span></td>
                         <td>2</td>
-                        <td style="font-weight: 600;">59.37</td>
-                        <td class="price-cell">47.04</td>
-                        <td><span class='positive'>+5.66%</span></td>
+                        <td style="font-weight: 600;">61.59</td>
+                        <td class="price-cell">46.01</td>
+                        <td><span class='positive'>+4.66%</span></td>
                         <td>2297.23</td>
                         <td><span class='neutral'>-</span></td>
                         <td><span class='neutral'>-</span></td>
                         <td>0.99</td>
                         <td><span class='positive'>+54.9%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="FILATEX">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('FILATEX', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:FILATEX" target="_blank" class="tv-link" title="Open in TradingView">FILATEX</a>
-                        </td>
-                        <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">52.54</td>
-                        <td class="price-cell">118.11</td>
-                        <td><span class='positive'>+3.38%</span></td>
-                        <td>5251.36</td>
-                        <td><span class='positive'>+7.6%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.26</td>
-                        <td><span class='positive'>+26.0%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="ICIL">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('ICIL', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ICIL" target="_blank" class="tv-link" title="Open in TradingView">ICIL</a>
-                        </td>
-                        <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">47.42</td>
-                        <td class="price-cell">697.5</td>
-                        <td><span class='positive'>+5.94%</span></td>
-                        <td>13814.29</td>
-                        <td><span class='positive'>+108.6%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.52</td>
-                        <td><span class='positive'>+38.4%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="PCJEWELLER">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('PCJEWELLER', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:PCJEWELLER" target="_blank" class="tv-link" title="Open in TradingView">PCJEWELLER</a>
-                        </td>
-                        <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">43.59</td>
-                        <td class="price-cell">15.49</td>
-                        <td><span class='positive'>+3.36%</span></td>
-                        <td>15192.22</td>
-                        <td><span class='positive'>+48.8%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.04</td>
-                        <td><span class='positive'>+47.5%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="WHEELS">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('WHEELS', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:WHEELS" target="_blank" class="tv-link" title="Open in TradingView">WHEELS</a>
-                        </td>
-                        <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">40.08</td>
-                        <td class="price-cell">2295.6</td>
-                        <td><span class='positive'>+2.03%</span></td>
-                        <td>6166.52</td>
-                        <td><span class='positive'>+55.1%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.5</td>
-                        <td><span class='positive'>+38.4%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="PGIL">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('PGIL', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:PGIL" target="_blank" class="tv-link" title="Open in TradingView">PGIL</a>
-                        </td>
-                        <td><span class="badge">Consumer Cyclical</span></td>
-                        <td>3</td>
-                        <td style="font-weight: 600;">21.79</td>
-                        <td class="price-cell">1539.3</td>
-                        <td><span class='positive'>+2.01%</span></td>
-                        <td>14240.46</td>
-                        <td><span class='positive'>+25.1%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.75</td>
-                        <td><span class='positive'>+35.8%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="RATNAVEER">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('RATNAVEER', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:RATNAVEER" target="_blank" class="tv-link" title="Open in TradingView">RATNAVEER</a>
-                        </td>
-                        <td><span class="badge">Basic Materials</span></td>
-                        <td>4</td>
-                        <td style="font-weight: 600;">57.39</td>
-                        <td class="price-cell">474.9</td>
-                        <td><span class='positive'>+5.78%</span></td>
-                        <td>3985.66</td>
-                        <td><span class='positive'>+32.0%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.24</td>
-                        <td><span class='positive'>+47.6%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="SAMBHV">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('SAMBHV', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SAMBHV" target="_blank" class="tv-link" title="Open in TradingView">SAMBHV</a>
-                        </td>
-                        <td><span class="badge">Basic Materials</span></td>
-                        <td>4</td>
-                        <td style="font-weight: 600;">33.88</td>
-                        <td class="price-cell">179.74</td>
-                        <td><span class='positive'>+0.95%</span></td>
-                        <td>5296.42</td>
-                        <td><span class='positive'>+7.8%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.48</td>
-                        <td><span class='positive'>+30.6%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="NAVINFLUOR">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('NAVINFLUOR', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR" target="_blank" class="tv-link" title="Open in TradingView">NAVINFLUOR</a>
-                        </td>
-                        <td><span class="badge">Basic Materials</span></td>
-                        <td>4</td>
-                        <td style="font-weight: 600;">26.14</td>
-                        <td class="price-cell">11508.0</td>
-                        <td><span class='positive'>+5.94%</span></td>
-                        <td>59072.43</td>
-                        <td><span class='positive'>+10.7%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.28</td>
-                        <td><span class='positive'>+70.7%</span></td>
                     </tr>
         
                     <tr class="" data-symbol="RAYMOND">
@@ -899,15 +747,34 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:RAYMOND" target="_blank" class="tv-link" title="Open in TradingView">RAYMOND</a>
                         </td>
                         <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">94.04</td>
-                        <td class="price-cell">1351.9</td>
-                        <td><span class='positive'>+2.59%</span></td>
+                        <td>3</td>
+                        <td style="font-weight: 600;">113.14</td>
+                        <td class="price-cell">1403.7</td>
+                        <td><span class='positive'>+7.14%</span></td>
                         <td>9018.28</td>
                         <td><span class='negative'>-27.6%</span></td>
                         <td><span class='neutral'>-</span></td>
                         <td>0.32</td>
                         <td><span class='positive'>+47.7%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="GREAVESCOT">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('GREAVESCOT', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT" target="_blank" class="tv-link" title="Open in TradingView">GREAVESCOT</a>
+                        </td>
+                        <td><span class="badge">Industrials</span></td>
+                        <td>3</td>
+                        <td style="font-weight: 600;">66.73</td>
+                        <td class="price-cell">345.25</td>
+                        <td><span class='positive'>+4.47%</span></td>
+                        <td>8190.57</td>
+                        <td><span class='negative'>-81.3%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.37</td>
+                        <td><span class='positive'>+44.8%</span></td>
                     </tr>
         
                     <tr class="" data-symbol="ONEPOINT">
@@ -918,10 +785,10 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:ONEPOINT" target="_blank" class="tv-link" title="Open in TradingView">ONEPOINT</a>
                         </td>
                         <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">49.08</td>
-                        <td class="price-cell">86.09</td>
-                        <td><span class='positive'>+8.36%</span></td>
+                        <td>3</td>
+                        <td style="font-weight: 600;">43.58</td>
+                        <td class="price-cell">82.87</td>
+                        <td><span class='positive'>+6.28%</span></td>
                         <td>2264.88</td>
                         <td><span class='positive'>+13.0%</span></td>
                         <td><span class='neutral'>-</span></td>
@@ -929,42 +796,23 @@
                         <td><span class='positive'>+42.8%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="MANAKCOAT">
+                    <tr class="" data-symbol="ROSSTECH">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('MANAKCOAT', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('ROSSTECH', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:MANAKCOAT" target="_blank" class="tv-link" title="Open in TradingView">MANAKCOAT</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ROSSTECH" target="_blank" class="tv-link" title="Open in TradingView">ROSSTECH</a>
                         </td>
                         <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">33.93</td>
-                        <td class="price-cell">173.22</td>
-                        <td><span class='positive'>+3.56%</span></td>
-                        <td>2054.98</td>
-                        <td><span class='positive'>+32.9%</span></td>
+                        <td>3</td>
+                        <td style="font-weight: 600;">42.67</td>
+                        <td class="price-cell">1709.8</td>
+                        <td><span class='positive'>+9.29%</span></td>
+                        <td>6405.22</td>
+                        <td><span class='positive'>+35.4%</span></td>
                         <td><span class='neutral'>-</span></td>
-                        <td>0.53</td>
-                        <td><span class='positive'>+26.3%</span></td>
-                    </tr>
-        
-                    <tr class="" data-symbol="GMMPFAUDLR">
-                        <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('GMMPFAUDLR', this)" title="Add to Focus">☆</button>
-                        </td>
-                        <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:GMMPFAUDLR" target="_blank" class="tv-link" title="Open in TradingView">GMMPFAUDLR</a>
-                        </td>
-                        <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">33.53</td>
-                        <td class="price-cell">1520.5</td>
-                        <td><span class='positive'>+6.34%</span></td>
-                        <td>6835.75</td>
-                        <td><span class='positive'>+39.3%</span></td>
-                        <td><span class='neutral'>-</span></td>
-                        <td>0.82</td>
-                        <td><span class='positive'>+59.4%</span></td>
+                        <td>2.91</td>
+                        <td><span class='positive'>+30.6%</span></td>
                     </tr>
         
                     <tr class="" data-symbol="MACPOWER">
@@ -975,10 +823,10 @@
                             <a href="https://in.tradingview.com/chart/?symbol=NSE:MACPOWER" target="_blank" class="tv-link" title="Open in TradingView">MACPOWER</a>
                         </td>
                         <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">31.41</td>
-                        <td class="price-cell">2636.7</td>
-                        <td><span class='positive'>+7.22%</span></td>
+                        <td>3</td>
+                        <td style="font-weight: 600;">28.1</td>
+                        <td class="price-cell">2597.6</td>
+                        <td><span class='positive'>+7.35%</span></td>
                         <td>2637.8</td>
                         <td><span class='positive'>+40.6%</span></td>
                         <td><span class='neutral'>-</span></td>
@@ -986,61 +834,232 @@
                         <td><span class='positive'>+31.9%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="UNIMECH">
+                    <tr class="" data-symbol="FILATEX">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('UNIMECH', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('FILATEX', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:UNIMECH" target="_blank" class="tv-link" title="Open in TradingView">UNIMECH</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:FILATEX" target="_blank" class="tv-link" title="Open in TradingView">FILATEX</a>
                         </td>
-                        <td><span class="badge">Industrials</span></td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">48.44</td>
+                        <td class="price-cell">115.22</td>
+                        <td><span class='positive'>+1.61%</span></td>
+                        <td>5251.36</td>
+                        <td><span class='positive'>+7.6%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.26</td>
+                        <td><span class='positive'>+26.0%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="WHEELS">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('WHEELS', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:WHEELS" target="_blank" class="tv-link" title="Open in TradingView">WHEELS</a>
+                        </td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">42.47</td>
+                        <td class="price-cell">2317.0</td>
+                        <td><span class='positive'>+3.45%</span></td>
+                        <td>6166.52</td>
+                        <td><span class='positive'>+55.1%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.5</td>
+                        <td><span class='positive'>+38.4%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="STYLEBAAZA">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('STYLEBAAZA', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:STYLEBAAZA" target="_blank" class="tv-link" title="Open in TradingView">STYLEBAAZA</a>
+                        </td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">38.67</td>
+                        <td class="price-cell">583.2</td>
+                        <td><span class='positive'>+6.54%</span></td>
+                        <td>4714.6</td>
+                        <td><span class='negative'>-1541.2%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>2.15</td>
+                        <td><span class='positive'>+44.2%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="WELSPUNLIV">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('WELSPUNLIV', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV" target="_blank" class="tv-link" title="Open in TradingView">WELSPUNLIV</a>
+                        </td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">37.02</td>
+                        <td class="price-cell">287.35</td>
+                        <td><span class='positive'>+1.89%</span></td>
+                        <td>27480.78</td>
+                        <td><span class='positive'>+5.2%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.47</td>
+                        <td><span class='positive'>+34.3%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="DELTACORP">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('DELTACORP', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:DELTACORP" target="_blank" class="tv-link" title="Open in TradingView">DELTACORP</a>
+                        </td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">36.87</td>
+                        <td class="price-cell">83.06</td>
+                        <td><span class='positive'>+4.28%</span></td>
+                        <td>2137.62</td>
+                        <td><span class='neutral'>-</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.04</td>
+                        <td><span class='positive'>+64.8%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="SANSERA">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('SANSERA', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SANSERA" target="_blank" class="tv-link" title="Open in TradingView">SANSERA</a>
+                        </td>
+                        <td><span class="badge">Consumer Cyclical</span></td>
+                        <td>4</td>
+                        <td style="font-weight: 600;">25.11</td>
+                        <td class="price-cell">5187.8</td>
+                        <td><span class='positive'>+4.13%</span></td>
+                        <td>33670.3</td>
+                        <td><span class='positive'>+24.8%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.24</td>
+                        <td><span class='positive'>+68.6%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="SYNCOMF">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('SYNCOMF', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SYNCOMF" target="_blank" class="tv-link" title="Open in TradingView">SYNCOMF</a>
+                        </td>
+                        <td><span class="badge">Healthcare</span></td>
                         <td>5</td>
-                        <td style="font-weight: 600;">26.09</td>
-                        <td class="price-cell">1955.1</td>
+                        <td style="font-weight: 600;">37.48</td>
+                        <td class="price-cell">29.16</td>
+                        <td><span class='positive'>+7.31%</span></td>
+                        <td>2661.14</td>
+                        <td><span class='positive'>+7.3%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.03</td>
+                        <td><span class='positive'>+49.8%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="SAMBHV">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('SAMBHV', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:SAMBHV" target="_blank" class="tv-link" title="Open in TradingView">SAMBHV</a>
+                        </td>
+                        <td><span class="badge">Basic Materials</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">39.2</td>
+                        <td class="price-cell">186.6</td>
+                        <td><span class='positive'>+5.02%</span></td>
+                        <td>5296.42</td>
+                        <td><span class='positive'>+7.8%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.48</td>
+                        <td><span class='positive'>+30.6%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="NEOGEN">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('NEOGEN', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:NEOGEN" target="_blank" class="tv-link" title="Open in TradingView">NEOGEN</a>
+                        </td>
+                        <td><span class="badge">Basic Materials</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">31.89</td>
+                        <td class="price-cell">3009.1</td>
                         <td><span class='positive'>+2.93%</span></td>
-                        <td>9951.85</td>
-                        <td><span class='positive'>+14.0%</span></td>
+                        <td>9146.72</td>
+                        <td><span class='negative'>-51.9%</span></td>
                         <td><span class='neutral'>-</span></td>
-                        <td>0.22</td>
-                        <td><span class='positive'>+20.3%</span></td>
+                        <td>1.04</td>
+                        <td><span class='positive'>+42.0%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="PDSL">
+                    <tr class="" data-symbol="ACUTAAS">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('PDSL', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('ACUTAAS', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:PDSL" target="_blank" class="tv-link" title="Open in TradingView">PDSL</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:ACUTAAS" target="_blank" class="tv-link" title="Open in TradingView">ACUTAAS</a>
                         </td>
-                        <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">22.86</td>
-                        <td class="price-cell">462.45</td>
-                        <td><span class='positive'>+1.0%</span></td>
-                        <td>6531.03</td>
-                        <td><span class='positive'>+125.1%</span></td>
+                        <td><span class="badge">Basic Materials</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">27.5</td>
+                        <td class="price-cell">4295.2</td>
+                        <td><span class='positive'>+3.24%</span></td>
+                        <td>35613.94</td>
+                        <td><span class='positive'>+68.6%</span></td>
                         <td><span class='neutral'>-</span></td>
-                        <td>0.62</td>
-                        <td><span class='positive'>+23.0%</span></td>
+                        <td>0.01</td>
+                        <td><span class='positive'>+60.4%</span></td>
                     </tr>
         
-                    <tr class="" data-symbol="CYIENT">
+                    <tr class="" data-symbol="NAVINFLUOR">
                         <td class="star-cell">
-                            <button class="star-btn" onclick="toggleFocus('CYIENT', this)" title="Add to Focus">☆</button>
+                            <button class="star-btn" onclick="toggleFocus('NAVINFLUOR', this)" title="Add to Focus">☆</button>
                         </td>
                         <td class="symbol">
-                            <a href="https://in.tradingview.com/chart/?symbol=NSE:CYIENT" target="_blank" class="tv-link" title="Open in TradingView">CYIENT</a>
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR" target="_blank" class="tv-link" title="Open in TradingView">NAVINFLUOR</a>
                         </td>
-                        <td><span class="badge">Industrials</span></td>
-                        <td>5</td>
-                        <td style="font-weight: 600;">21.72</td>
-                        <td class="price-cell">1462.1</td>
-                        <td><span class='positive'>+10.97%</span></td>
-                        <td>15243.1</td>
-                        <td><span class='positive'>+16.6%</span></td>
+                        <td><span class="badge">Basic Materials</span></td>
+                        <td>6</td>
+                        <td style="font-weight: 600;">24.31</td>
+                        <td class="price-cell">11410.0</td>
+                        <td><span class='positive'>+6.45%</span></td>
+                        <td>59072.43</td>
+                        <td><span class='positive'>+10.7%</span></td>
                         <td><span class='neutral'>-</span></td>
-                        <td>0.49</td>
-                        <td><span class='positive'>+74.9%</span></td>
+                        <td>0.28</td>
+                        <td><span class='positive'>+70.7%</span></td>
+                    </tr>
+        
+                    <tr class="" data-symbol="CENTUM">
+                        <td class="star-cell">
+                            <button class="star-btn" onclick="toggleFocus('CENTUM', this)" title="Add to Focus">☆</button>
+                        </td>
+                        <td class="symbol">
+                            <a href="https://in.tradingview.com/chart/?symbol=NSE:CENTUM" target="_blank" class="tv-link" title="Open in TradingView">CENTUM</a>
+                        </td>
+                        <td><span class="badge">Technology</span></td>
+                        <td>7</td>
+                        <td style="font-weight: 600;">29.56</td>
+                        <td class="price-cell">4698.3</td>
+                        <td><span class='positive'>+10.41%</span></td>
+                        <td>6530.86</td>
+                        <td><span class='negative'>-78.3%</span></td>
+                        <td><span class='neutral'>-</span></td>
+                        <td>0.29</td>
+                        <td><span class='positive'>+48.2%</span></td>
                     </tr>
         
                 </tbody>

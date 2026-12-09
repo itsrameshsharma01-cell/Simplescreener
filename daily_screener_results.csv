@@ -1,19 +1,21 @@
 Symbol,Price,3M_Ret,1W_Ret,Dist_10EMA,Is_Watchlist,Is_Breakout,MarketCap_Cr,Sector,RS_Score,Debt_Equity,Free_Float,QoQ_Sales,QoQ_EPS,Sector_Rank
-HMAAGRO.NS,40.44,93.59,-8.2,-0.92,True,False,2025.11,Consumer Defensive,85.02,0.97,24.1,N/A,105.6,1
-STLNETWORK.NS,47.04,67.94,5.9,5.66,False,False,2297.23,Communication Services,59.37,0.99,54.9,N/A,N/A,2
-FILATEX.NS,118.11,61.11,4.79,3.38,True,False,5251.36,Consumer Cyclical,52.54,0.26,26.0,N/A,7.6,3
-ICIL.NS,697.5,55.99,2.75,5.94,False,False,13814.29,Consumer Cyclical,47.42,0.52,38.4,N/A,108.6,3
-PCJEWELLER.NS,15.49,52.16,9.86,3.36,True,False,15192.22,Consumer Cyclical,43.59,0.04,47.5,N/A,48.8,3
-WHEELS.NS,2295.6,48.65,2.17,2.03,True,False,6166.52,Consumer Cyclical,40.08,0.5,38.4,N/A,55.1,3
-PGIL.NS,1539.3,30.36,-0.34,2.01,True,False,14240.46,Consumer Cyclical,21.79,0.75,35.8,N/A,25.1,3
-RATNAVEER.NS,474.9,65.96,4.74,5.78,False,False,3985.66,Basic Materials,57.39,0.24,47.6,N/A,32.0,4
-SAMBHV.NS,179.74,42.45,2.54,0.95,True,False,5296.42,Basic Materials,33.88,0.48,30.6,N/A,7.8,4
-NAVINFLUOR.NS,11508.0,34.71,6.7,5.94,False,False,59072.43,Basic Materials,26.14,0.28,70.7,N/A,10.7,4
-RAYMOND.NS,1351.9,102.61,2.89,2.59,True,False,9018.28,Industrials,94.04,0.32,47.7,N/A,-27.6,5
-ONEPOINT.NS,86.09,57.65,8.77,8.36,False,False,2264.88,Industrials,49.08,0.55,42.8,N/A,13.0,5
-MANAKCOAT.NS,173.22,42.5,1.68,3.56,True,False,2054.98,Industrials,33.93,0.53,26.3,N/A,32.9,5
-GMMPFAUDLR.NS,1520.5,42.1,0.65,6.34,False,False,6835.75,Industrials,33.53,0.82,59.4,N/A,39.3,5
-MACPOWER.NS,2636.7,39.98,5.27,7.22,False,False,2637.8,Industrials,31.41,0.04,31.9,N/A,40.6,5
-UNIMECH.NS,1955.1,34.66,2.21,2.93,True,False,9951.85,Industrials,26.09,0.22,20.3,N/A,14.0,5
-PDSL.NS,462.45,31.43,-0.66,1.0,True,False,6531.03,Industrials,22.86,0.62,23.0,N/A,125.1,5
-CYIENT.NS,1462.1,30.29,10.73,10.97,False,False,15243.1,Industrials,21.72,0.49,74.9,N/A,16.6,5
+HMAAGRO.NS,40.88,95.41,-2.25,-0.05,True,False,2025.11,Consumer Defensive,87.6,0.97,24.1,N/A,105.6,1
+CUPID.NS,443.5,61.24,2.86,5.2,False,False,63131.82,Consumer Defensive,53.43,0.2,33.2,N/A,21.7,1
+STLNETWORK.NS,46.01,69.4,8.44,4.66,False,False,2297.23,Communication Services,61.59,0.99,54.9,N/A,N/A,2
+RAYMOND.NS,1403.7,120.95,5.8,7.14,False,False,9018.28,Industrials,113.14,0.32,47.7,N/A,-27.6,3
+GREAVESCOT.NS,345.25,74.54,-0.3,4.47,False,False,8190.57,Industrials,66.73,0.37,44.8,N/A,-81.3,3
+ONEPOINT.NS,82.87,51.39,7.37,6.28,False,False,2264.88,Industrials,43.58,0.55,42.8,N/A,13.0,3
+ROSSTECH.NS,1709.8,50.48,7.82,9.29,False,True,6405.22,Industrials,42.67,2.91,30.6,N/A,35.4,3
+MACPOWER.NS,2597.6,35.91,1.64,7.35,False,False,2637.8,Industrials,28.1,0.04,31.9,N/A,40.6,3
+FILATEX.NS,115.22,56.25,-1.66,1.61,True,False,5251.36,Consumer Cyclical,48.44,0.26,26.0,N/A,7.6,4
+WHEELS.NS,2317.0,50.28,3.53,3.45,True,False,6166.52,Consumer Cyclical,42.47,0.5,38.4,N/A,55.1,4
+STYLEBAAZA.NS,583.2,46.48,5.55,6.54,False,False,4714.6,Consumer Cyclical,38.67,2.15,44.2,N/A,-1541.2,4
+WELSPUNLIV.NS,287.35,44.83,-0.48,1.89,True,False,27480.78,Consumer Cyclical,37.02,0.47,34.3,N/A,5.2,4
+DELTACORP.NS,83.06,44.68,9.46,4.28,False,False,2137.62,Consumer Cyclical,36.87,0.04,64.8,N/A,N/A,4
+SANSERA.NS,5187.8,32.92,3.69,4.13,False,True,33670.3,Consumer Cyclical,25.11,0.24,68.6,N/A,24.8,4
+SYNCOMF.NS,29.16,45.29,2.03,7.31,False,False,2661.14,Healthcare,37.48,0.03,49.8,N/A,7.3,5
+SAMBHV.NS,186.6,47.01,7.12,5.02,False,False,5296.42,Basic Materials,39.2,0.48,30.6,N/A,7.8,6
+NEOGEN.NS,3009.1,39.7,0.53,2.93,True,False,9146.72,Basic Materials,31.89,1.04,42.0,N/A,-51.9,6
+ACUTAAS.NS,4295.2,35.31,3.87,3.24,True,False,35613.94,Basic Materials,27.5,0.01,60.4,N/A,68.6,6
+NAVINFLUOR.NS,11410.0,32.12,4.58,6.45,False,False,59072.43,Basic Materials,24.31,0.28,70.7,N/A,10.7,6
+CENTUM.NS,4698.3,37.37,12.06,10.41,False,True,6530.86,Technology,29.56,0.29,48.2,N/A,-78.3,7
